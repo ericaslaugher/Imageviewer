@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">My Gallery</string>
+    <string name="desc_previous">Ảnh trước đó</string>
+    <string name="desc_next">Ảnh tiếp theo</string>
+    <string name="desc_main_image">Hình ảnh chính</string>
+    <string name="default_title">Tên tác phẩm</string>
+</resources>

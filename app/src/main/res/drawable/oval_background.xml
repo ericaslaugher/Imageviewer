@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="oval">
+
+    <!--
+    Đây là màu đen (000000) với 50% độ mờ (80).
+    Bạn có thể thay đổi #80000000 thành #50FFFFFF (trắng mờ) nếu muốn.
+    -->
+    <solid android:color="#80000000" />
+
+    <size
+        android:width="48dp"
+        android:height="48dp" />
+</shape>
